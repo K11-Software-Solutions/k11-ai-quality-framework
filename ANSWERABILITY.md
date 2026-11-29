@@ -1,10 +1,10 @@
-# Answerability in AI Systems
+# K11 Layer 2 · Answerability in AI Systems
 
 **A system is answerable when, for each consequential effect, the right information reaches a named party who has the authority and the duty to respond, and something follows if they do not.**
 
 The [11 Key Dimensions](README.md) measure whether an AI system works and produce the evidence. Answerability asks the next question: **if the system is wrong, who is required to correct it, with what information, and with what power?** A system can be fully explainable and still leave nobody obligated to respond when it causes harm. That is the *answerability gap*.
 
-| | K11: 11 Key Dimensions | Answerability |
+| | Layer 1 · Quality (11 Key Dimensions) | Layer 2 · Answerability |
 |---|---|---|
 | Question | Does it work, and can we prove it? | If it's wrong, who must respond, and can they? |
 | Unit | The AI system | The whole arrangement: system, people, authority, appeals, repair |
