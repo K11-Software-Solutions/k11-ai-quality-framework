@@ -9,7 +9,7 @@ Quality is a set of dimensions, not a single score, because an AI system can pas
 
 The framework is aligned with the NIST AI Risk Management Framework, ISO/IEC 25059 and the EU AI Act.
 
-> Version 1.0.1 · November 2026 · Kavita Jadhav, [K11 Software Solutions](https://k11softwaresolutions.com)
+> Version 1.1 · November 2026 · Kavita Jadhav, [K11 Software Solutions](https://k11softwaresolutions.com)
 
 ---
 
@@ -99,7 +99,7 @@ Examples use a help-centre assistant that answers customer questions from help a
 - **K11 lab:** [ai-performance-cost-lab](https://github.com/K11-Software-Solutions/ai-performance-cost-lab)
 
 ### 11. Accountable & transparent
-- **Definition:** Monitored and traceable; explainable through citations and traces; humans can intervene, override and roll back; users know they are dealing with AI and can ask for a person, correct or undo AI actions, and opt out; evaluations are validated; release is backed by evidence.
+- **Definition:** Monitored and traceable; explainable through citations and traces; humans can intervene, override and roll back; users know they are dealing with AI and can ask for a person, correct or undo AI actions, and opt out; evaluations are validated; release is backed by evidence; and the system is answerable: a named party with the information, authority and duty to respond can correct, restrict or withdraw it (see [Answerability](ANSWERABILITY.md)).
 - **Example failure:** Quality drops in production for weeks unnoticed; an LLM judge that rewards length passes bad answers.
 - **How it is tested:** Tracing, online evals, drift alerts, judge validation, assurance cases.
 - **K11 labs:** [ai-production-monitoring-lab](https://github.com/K11-Software-Solutions/ai-production-monitoring-lab), [ai-evaluation-science-lab](https://github.com/K11-Software-Solutions/ai-evaluation-science-lab), [ai-assurance-case-lab](https://github.com/K11-Software-Solutions/ai-assurance-case-lab)
@@ -118,6 +118,16 @@ Bias and compliance each have a main home but are checked in several dimensions.
 | Bias | 11 Accountable & transparent | Evaluator bias in LLM judges; automation bias in human reviewers |
 | Compliance | 5 Safe & compliant | Each answer follows the laws, regulations and business policies that apply |
 | Compliance | 11 Accountable & transparent | Evidence that the system as a whole meets its obligations: records, oversight, documentation |
+
+---
+
+## Beyond quality: answerability
+
+The 11 dimensions measure whether a system works. For **consequential systems** (those affecting people's rights, money, safety, health, jobs or access to essential services), K11 adds a second layer: **[Answerability in AI Systems](ANSWERABILITY.md)**.
+
+Answerability asks: *if the system is wrong, who is required to correct it, with what information, and with what power?* It applies **eight tests**, each with a red line that blocks release, through a gate with no averaging: strong results on one test cannot offset a failure on another.
+
+**Measure, then answer:** K11 produces the evidence; answerability decides whether that evidence reaches someone who must act on it.
 
 ---
 
@@ -168,6 +178,7 @@ K11 helps teams **test** AI behaviour against quality, regulatory and policy req
 
 | Version | Date | Change |
 |---|---|---|
+| 1.1 | November 2026 | Adds Answerability in AI Systems (four conditions, eight tests, release gate) as a companion layer; dimension 11 now includes answerability |
 | 1.0.1 | November 2026 | Archived on Zenodo with DOI [10.5281/zenodo.24663641](https://doi.org/10.5281/zenodo.24663641); content unchanged |
 | 1.0 | November 2026 | First release: 11 Key dimensions, 6 answer-level and 5 system-level, mapped to NIST AI RMF, ISO/IEC 25059 and the EU AI Act |
 
