@@ -9,6 +9,10 @@ Quality is a set of dimensions, not a single score, because an AI system can pas
 
 K11 has two layers: **Layer 1 · Quality**, the 11 Key dimensions below, and **Layer 2 · Answerability**, a release gate for consequential systems ([details](ANSWERABILITY.md)).
 
+<p align="center"><img src="assets/k11_research_poster.png" alt="K11: Key Dimensions 11, a two-layer framework. Layer 1 Quality lists the 11 Key dimensions; Layer 2 Answerability shows eight tests and a release gate with proceed, restrict and block outcomes." width="640"></p>
+
+<p align="center"><sub>Poster: <a href="assets/k11_research_poster.png">research version</a> · <a href="assets/k11_framework_poster.png">summary version</a></sub></p>
+
 The framework is aligned with the NIST AI Risk Management Framework, ISO/IEC 25059 and the EU AI Act.
 
 > Version 1.1.1 · November 2026 · Kavita Jadhav, [K11 Software Solutions](https://k11softwaresolutions.com)
