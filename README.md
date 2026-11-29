@@ -1,12 +1,15 @@
 # K11: 11 Key Dimensions of AI Quality
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24663641.svg)](https://doi.org/10.5281/zenodo.24663641)
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 **K11 stands for the 11 Key dimensions of AI quality: six questions for every answer, five for every system.**
 
 Quality is a set of dimensions, not a single score, because an AI system can pass on one and fail badly on another. Each dimension below has a definition, a typical failure, a test method and an open-source [K11 Tech Lab](https://github.com/K11-Software-Solutions) project that demonstrates it.
 
 The framework is aligned with the NIST AI Risk Management Framework, ISO/IEC 25059 and the EU AI Act.
 
-> Version 1.0 · November 2026 · Kavita Jadhav, [K11 Software Solutions](https://k11softwaresolutions.com)
+> Version 1.0.1 · November 2026 · Kavita Jadhav, [K11 Software Solutions](https://k11softwaresolutions.com)
 
 ---
 
@@ -165,13 +168,24 @@ K11 helps teams **test** AI behaviour against quality, regulatory and policy req
 
 | Version | Date | Change |
 |---|---|---|
+| 1.0.1 | November 2026 | Archived on Zenodo with DOI [10.5281/zenodo.24663641](https://doi.org/10.5281/zenodo.24663641); content unchanged |
 | 1.0 | November 2026 | First release: 11 Key dimensions, 6 answer-level and 5 system-level, mapped to NIST AI RMF, ISO/IEC 25059 and the EU AI Act |
 
 ## Citing K11
 
-A DOI will be added here once v1.0 is archived on Zenodo.
+> Jadhav, K. (2026). *K11: 11 Key Dimensions of AI Quality* (Version 1.0.1). K11 Software Solutions. https://doi.org/10.5281/zenodo.24663641
 
-> Jadhav, K. (2026). *K11: 11 Key Dimensions of AI Quality* (Version 1.0). K11 Software Solutions. https://github.com/K11-Software-Solutions/k11-ai-quality-framework
+```bibtex
+@software{jadhav_2026_k11,
+  author    = {Jadhav, Kavita},
+  title     = {K11: 11 Key Dimensions of AI Quality},
+  version   = {1.0.1},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24663641},
+  url       = {https://doi.org/10.5281/zenodo.24663641}
+}
+```
 
 ## License
 
